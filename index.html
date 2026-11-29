@@ -3,6 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Simulado digital de Engenharia de Software com questões comentadas do ENADE e do POSCOMP. Projeto de extensão da UEMG Carangola." />
   <title>Simulado SI — Engenharia de Software (Grupo 2)</title>
   <link rel="stylesheet" href="css/style.css" />
 </head>
@@ -29,21 +30,19 @@
 
       <div class="info-grid">
         <div class="info-box">
-          <h3>Eixos Abordados</h3>
-          <ul>
-            <li>Processos de Desenvolvimento e Métodos Ágeis</li>
-            <li>Engenharia de Requisitos e Modelagem de Software (UML)</li>
-            <li>Testes, Qualidade e Manutenção de Software</li>
-          </ul>
-        </div>
-        <div class="info-box">
           <h3>Como Funciona</h3>
           <ul>
-            <li>Escolha o modo completo (simulado geral) ou filtre por subárea.</li>
+            <li>Escolha o modo: <strong>Simulado</strong> (gabarito só no final) ou <strong>Estudo</strong> (explicação logo após cada resposta).</li>
             <li>Navegue livremente entre as questões e marque dúvidas para revisão.</li>
             <li>Ao finalizar, confira seu diagnóstico por eixo e o gabarito comentado.</li>
           </ul>
         </div>
+      </div>
+
+      <div class="topics-section">
+        <h3>Temas do simulado</h3>
+        <p class="muted-text">Veja o que cada tema aborda. Clique em um deles para montar o simulado só com ele (clique de novo para voltar a todos).</p>
+        <div id="topic-grid" class="topic-grid"></div>
       </div>
 
       <div class="config-panel">
@@ -51,12 +50,6 @@
           <label for="select-subarea">Área Temática (Grupo 2):</label>
           <select id="select-subarea">
             <option value="TODAS">Todas as subáreas (Simulado Completo)</option>
-            <option value="Processos e Métodos Ágeis">Processos e Métodos Ágeis</option>
-            <option value="Engenharia de Requisitos">Engenharia de Requisitos</option>
-            <option value="Modelagem de Software">Modelagem de Software</option>
-            <option value="Testes de Software">Testes de Software</option>
-            <option value="Qualidade de Software">Qualidade de Software</option>
-            <option value="Manutenção e Configuração">Manutenção e Configuração</option>
           </select>
         </div>
 
@@ -69,6 +62,30 @@
             <option value="Avançado">Avançado</option>
           </select>
         </div>
+      </div>
+
+      <div class="config-panel">
+        <div class="form-group">
+          <label for="select-modo">Modo:</label>
+          <select id="select-modo">
+            <option value="simulado">Simulado (gabarito no final)</option>
+            <option value="estudo">Estudo (explicação após cada resposta)</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label for="select-qtd">Quantidade de questões:</label>
+          <select id="select-qtd">
+            <option value="10">10 questões</option>
+            <option value="20">20 questões</option>
+            <option value="5">5 questões</option>
+            <option value="0">Todas as disponíveis</option>
+          </select>
+        </div>
+      </div>
+
+      <div id="history-box" class="info-box hidden history-box">
+        <h3>Suas últimas tentativas (salvas neste navegador)</h3>
+        <ul id="history-list"></ul>
       </div>
 
       <div class="setup-footer">
@@ -97,6 +114,7 @@
         </div>
 
         <div id="options-container" class="options-list"></div>
+        <div id="feedback-box" class="justification-box hidden" aria-live="polite"></div>
 
         <div class="question-actions">
           <button id="btn-flag" class="btn btn-outline">Marcar para revisão</button>
@@ -143,7 +161,7 @@
       </div>
 
       <!-- COLETA EXTENSIONISTA (ETAPA 5) -->
-      <div class="card extension-box">
+      <div id="survey-box" class="card extension-box">
         <div>
           <h3>Avaliação Extensionista (Sua opinião melhora esta ferramenta)</h3>
           <p>
@@ -151,8 +169,7 @@
             responda ao formulário rápido (1 minuto) sobre a clareza das questões e usabilidade do simulado.
           </p>
         </div>
-        <!-- Substitua o href pelo link real do Google Forms / Tally do grupo -->
-        <a id="survey-link" href="https://forms.google.com" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
+        <a id="survey-link" href="#" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
           Avaliar Simulado
         </a>
       </div>
@@ -160,12 +177,19 @@
       <div class="card">
         <div class="review-header">
           <h3>Gabarito Comentado e Fontes Oficiais</h3>
-          <button id="btn-restart" class="btn btn-secondary">Novo Simulado</button>
+          <div class="review-actions">
+            <button id="btn-only-wrong" class="btn btn-outline">Mostrar só as erradas</button>
+            <button id="btn-restart" class="btn btn-secondary">Novo Simulado</button>
+          </div>
         </div>
         <div id="review-container" class="review-list"></div>
       </div>
     </section>
   </main>
+
+  <footer class="container site-footer">
+    <p>AEC • Tópicos em Sistemas de Informação • UEMG Carangola. Questões do ENADE/INEP e POSCOMP/SBC, utilizadas para fins educacionais, com fonte indicada em cada questão.</p>
+  </footer>
 
   <script src="js/app.js"></script>
 </body>

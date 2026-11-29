@@ -498,8 +498,8 @@
       "correta": "A implementação de um novo relatório gerencial para atender a uma nova demanda de negócio do cliente configura manutenção evolutiva (adição ou expansão de funcionalidades no software em operação).",
       "distratores": "A manutenção corretiva (A) corrige falhas e defeitos existentes; a preventiva (D) refatora ou reestrutura o código para evitar problemas futuros; a adaptativa (E) ajusta o sistema a mudanças de ambiente técnico ou legislação externa; e 'funcional' (C) não constitui uma classificação padrão de manutenção de software."
     }
-  }
-  ,{
+  },
+  {
     "id": "ENADE2011-SI-Q25",
     "subarea": "Modelagem de Software",
     "nivel_dificuldade": "Intermediário",
@@ -623,10 +623,10 @@
       "correta": "A primeira asserção é falsa e a segunda é verdadeira. O modelo em cascata organiza as atividades técnicas de engenharia de forma linear e sequencial (segunda asserção verdadeira), mas não incorpora explicitamente ciclos gerenciais de avaliação de riscos e tomada de decisão iterativa — característica introduzida pelo modelo Espiral de Boehm (primeira asserção falsa).",
       "distratores": "As alternativas A, B e C erram ao considerar verdadeira a primeira asserção, enquanto a alternativa E erra ao invalidar a definição clássica sequencial do modelo em cascata na segunda asserção."
     }
-  }
-  ,{
+  },
+  {
     "id": "POSCOMP2019-Q53",
-    "subarea": "Testes e Qualidade",
+    "subarea": "Testes de Software",
     "nivel_dificuldade": "Intermediário",
     "fonte": {
       "exame": "POSCOMP",
@@ -701,7 +701,7 @@
   },
   {
     "id": "POSCOMP2024-Q58",
-    "subarea": "Testes e Qualidade",
+    "subarea": "Testes de Software",
     "nivel_dificuldade": "Básico",
     "fonte": {
       "exame": "POSCOMP",
@@ -776,7 +776,7 @@
   },
   {
     "id": "POSCOMP2023-Q34",
-    "subarea": "Modelagem e UML",
+    "subarea": "Modelagem de Software",
     "nivel_dificuldade": "Intermediário",
     "fonte": {
       "exame": "POSCOMP",
@@ -801,7 +801,7 @@
   },
   {
     "id": "POSCOMP2024-Q35",
-    "subarea": "Modelagem e UML",
+    "subarea": "Modelagem de Software",
     "nivel_dificuldade": "Básico",
     "fonte": {
       "exame": "POSCOMP",
@@ -823,7 +823,8 @@
       "correta": "A alternativa D está correta. Como \"Círculo\" é uma subclasse de \"Ponto\" (relação de generalização/herança) e redefine a operação \"+print()\" declarada na superclasse, caracteriza-se o polimorfismo de inclusão por sobrescrita de método.",
       "distratores": "A relação entre \"Ponto\" e \"Quadro\" (A) representa uma agregação; \"-x\" e \"-y\" (B) são atributos encapsulados; \"+getX()\" e \"+getY()\" (C) são métodos acessores herdados sem sobrescrita; e \"+setRaio()\" (E) é um método específico definido apenas na subclasse \"Círculo\"."
     }
-  },{
+  },
+  {
     "id": "POSCOMP2025-Q58",
     "subarea": "Arquitetura de Software",
     "nivel_dificuldade": "Intermediário",
@@ -896,6 +897,84 @@
     "justificativa": {
       "correta": "A alternativa C está correta. Segundo Roger Pressman, o modelo de processo de Reengenharia de Software compreende exatamente as seis atividades cíclicas descritas: análise de inventário, reestruturação de documentos, engenharia reversa, reestruturação de código, reestruturação de dados e engenharia direta.",
       "distratores": "Refatoração (A) altera apenas a estrutura interna do código sem envolver reconstrução completa de plataforma ou reestruturação formal de dados e documentação; manutenção adaptativa (B) ajusta o software a mudanças no ambiente operacional sem reestruturar todo o sistema legado; melhoria do processo (D) atua sobre a maturidade dos processos organizacionais; e garantia da qualidade (E) envolve auditoria e conformidade de padrões."
+    }
+  },
+  {
+    "id": "POSCOMP2017-Q53",
+    "subarea": "Manutenção e Configuração",
+    "nivel_dificuldade": "Intermediário",
+    "fonte": {
+      "exame": "POSCOMP (adaptada)",
+      "instituicao": "SBC",
+      "ano": 2017,
+      "numero_questao": 53
+    },
+    "enunciado": "Na abordagem clássica de Sommerville, o gerenciamento de configuração de software é dividido em quatro atividades essenciais. Qual alternativa as apresenta corretamente?",
+    "imagem_url": null,
+    "alternativas": {
+      "A": "Definição, auditoria, gerenciamento de releases e construção de sistemas.",
+      "B": "Planejamento, auditoria, gerenciamento de itens de configuração e construção de sistemas.",
+      "C": "Definição, gerenciamento de mudanças, gerenciamento de itens de configuração e auditoria de sistemas.",
+      "D": "Planejamento, gerenciamento de mudanças, gerenciamento de componentes e auditoria de sistemas.",
+      "E": "Planejamento, gerenciamento de mudanças, gerenciamento de versões e releases, e construção de sistemas."
+    },
+    "gabarito": "E",
+    "gabarito_conferido": false,
+    "justificativa": {
+      "correta": "As quatro atividades clássicas são: planejamento do gerenciamento de configuração, gerenciamento de mudanças, gerenciamento de versões e releases e construção (build) do sistema. A alternativa E é a única que traz as quatro.",
+      "distratores": "A) \"Definição\" não é uma das atividades (o ponto de partida é o planejamento) e a auditoria não está entre as quatro; releases são tratados junto com versões.\nB) Itens de configuração são aquilo que se controla, não uma atividade, e a auditoria não faz parte do conjunto essencial.\nC) Troca o planejamento por \"definição\" e termina em auditoria, deixando de fora a construção do sistema.\nD) Parece certa, mas substitui versões e releases por \"gerenciamento de componentes\" e fecha com auditoria em vez de construção de sistemas."
+    }
+  },
+  {
+    "id": "POSCOMP2017-Q56",
+    "subarea": "Modelagem de Software",
+    "nivel_dificuldade": "Básico",
+    "fonte": {
+      "exame": "POSCOMP (adaptada)",
+      "instituicao": "SBC",
+      "ano": 2017,
+      "numero_questao": 56
+    },
+    "enunciado": "Associe, na ordem, cada finalidade ao diagrama da UML:\nI. mostrar em quais nós de hardware os componentes de software são executados;\nII. organizar a estrutura da implementação em componentes e suas dependências;\nIII. mostrar a troca de mensagens entre objetos ao longo do tempo;\nIV. agrupar elementos logicamente, indicando as dependências entre os grupos.\n\nQual alternativa preenche corretamente os diagramas I, II, III e IV?",
+    "imagem_url": null,
+    "alternativas": {
+      "A": "Implantação, Componentes, Sequência, Pacotes.",
+      "B": "Componentes, Implantação, Sequência, Pacotes.",
+      "C": "Implantação, Componentes, Comunicação, Pacotes.",
+      "D": "Implantação, Pacotes, Sequência, Componentes.",
+      "E": "Componentes, Classes, Sequência, Implantação."
+    },
+    "gabarito": "A",
+    "gabarito_conferido": false,
+    "justificativa": {
+      "correta": "I) Diagrama de implantação: mapeia software em nós de hardware. II) Diagrama de componentes: estrutura da implementação e dependências. III) Diagrama de sequência: mensagens ordenadas no tempo. IV) Diagrama de pacotes: agrupamento lógico e dependências entre grupos.",
+      "distratores": "B) Inverte I e II: quem relaciona software e hardware é o de implantação; o de componentes mostra a estrutura do software.\nC) O diagrama de comunicação também mostra mensagens, mas enfatiza os vínculos entre objetos; quem destaca a ordem no tempo é o de sequência.\nD) Troca II e IV: pacotes agrupam elementos logicamente, enquanto componentes organizam a implementação.\nE) Componentes não mapeiam hardware, classes mostram estrutura estática (não agrupamento lógico) e o de implantação não faz agrupamento."
+    }
+  },
+  {
+    "id": "POSCOMP2017-Q70",
+    "subarea": "Engenharia de Requisitos",
+    "nivel_dificuldade": "Básico",
+    "fonte": {
+      "exame": "POSCOMP (adaptada)",
+      "instituicao": "SBC",
+      "ano": 2017,
+      "numero_questao": 70
+    },
+    "enunciado": "Considere estes requisitos não funcionais de um sistema:\nI. O sistema deve ser codificado em Java.\nII. O sistema deve funcionar nos navegadores Chrome, Edge e Safari.\nIII. O sistema deve obter dados de uma rede social por meio da API REST pública dela.\n\nQual alternativa classifica corretamente, na ordem, os requisitos I, II e III?",
+    "imagem_url": null,
+    "alternativas": {
+      "A": "Desempenho, portabilidade, padrões.",
+      "B": "Implementação, portabilidade, interoperabilidade.",
+      "C": "Eficiência, padrões, interoperabilidade.",
+      "D": "Implementação, interoperabilidade, portabilidade.",
+      "E": "Padrões, portabilidade, desempenho."
+    },
+    "gabarito": "B",
+    "gabarito_conferido": false,
+    "justificativa": {
+      "correta": "I) Impor a linguagem de programação é um requisito de implementação. II) Funcionar em vários navegadores é portabilidade. III) Consumir a API de outro sistema é interoperabilidade.",
+      "distratores": "A) Nenhum item fala de tempo de resposta (desempenho), e usar uma API externa é integração entre sistemas, não um padrão a seguir.\nC) O requisito I impõe uma tecnologia, não eficiência, e rodar em vários navegadores é portabilidade, não padrões.\nD) Troca II e III: vários navegadores é portabilidade; integrar-se a uma API externa é interoperabilidade.\nE) Impor a linguagem é implementação (padrões se referem a normas e processos a seguir), e nenhum item trata de desempenho."
     }
   }
 ]
