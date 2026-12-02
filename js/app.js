@@ -1,7 +1,7 @@
 // ====== CONFIGURAÇÃO ======
 // Cole aqui o link do formulário de avaliação (Google Forms/Tally). Enquanto estiver vazio, o card de avaliação fica oculto.
 const CONFIG = {
-  SURVEY_URL: "",
+  SURVEY_URL: "https://form.jotform.com/263353204498056",
   HISTORY_KEY: "simulado-g2-historico",
 };
 
