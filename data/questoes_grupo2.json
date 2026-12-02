@@ -919,11 +919,11 @@
       "E": "Planejamento, gerenciamento de mudanças, gerenciamento de versões e releases, e construção de sistemas."
     },
     "gabarito": "E",
-    "gabarito_conferido": false,
     "justificativa": {
-      "correta": "As quatro atividades clássicas são: planejamento do gerenciamento de configuração, gerenciamento de mudanças, gerenciamento de versões e releases e construção (build) do sistema. A alternativa E é a única que traz as quatro.",
-      "distratores": "A) \"Definição\" não é uma das atividades (o ponto de partida é o planejamento) e a auditoria não está entre as quatro; releases são tratados junto com versões.\nB) Itens de configuração são aquilo que se controla, não uma atividade, e a auditoria não faz parte do conjunto essencial.\nC) Troca o planejamento por \"definição\" e termina em auditoria, deixando de fora a construção do sistema.\nD) Parece certa, mas substitui versões e releases por \"gerenciamento de componentes\" e fecha com auditoria em vez de construção de sistemas."
-    }
+      "correta": "Gabarito E. Na abordagem clássica de Sommerville, a gerência de configuração (GC) se organiza em quatro atividades: (1) planejamento da GC, que define o que será controlado e como; (2) gerenciamento de mudanças, que registra, avalia e aprova pedidos de alteração; (3) gerenciamento de versões e releases, que controla as versões dos itens e o que é entregue ao cliente; e (4) construção do sistema (build), que monta o executável a partir das versões corretas dos componentes. Só a alternativa E reúne as quatro. Atenção: edições mais recentes do livro separam versões e releases em atividades distintas, mas nenhuma alternativa segue essa divisão, então E é a única compatível com o enunciado.",
+      "distratores": "A) \"Definição\" não é atividade da GC (o ponto de partida é o planejamento) e a auditoria não está entre as quatro.\nB) Item de configuração é aquilo que se controla (código, documentos, scripts), não uma atividade; além disso, falta o gerenciamento de mudanças.\nC) Troca o planejamento por \"definição\", mantém itens de configuração como se fossem atividade e deixa de fora a construção do sistema.\nD) É a mais enganosa: tem planejamento e mudanças, mas troca versões e releases por \"gerenciamento de componentes\" e termina com auditoria em vez de construção do sistema."
+    },
+    "dica": "Memorize como PMVC: Planejamento, Mudanças, Versões/releases e Construção."
   },
   {
     "id": "POSCOMP2017-Q56",
@@ -945,11 +945,11 @@
       "E": "Componentes, Classes, Sequência, Implantação."
     },
     "gabarito": "A",
-    "gabarito_conferido": false,
     "justificativa": {
-      "correta": "I) Diagrama de implantação: mapeia software em nós de hardware. II) Diagrama de componentes: estrutura da implementação e dependências. III) Diagrama de sequência: mensagens ordenadas no tempo. IV) Diagrama de pacotes: agrupamento lógico e dependências entre grupos.",
-      "distratores": "B) Inverte I e II: quem relaciona software e hardware é o de implantação; o de componentes mostra a estrutura do software.\nC) O diagrama de comunicação também mostra mensagens, mas enfatiza os vínculos entre objetos; quem destaca a ordem no tempo é o de sequência.\nD) Troca II e IV: pacotes agrupam elementos logicamente, enquanto componentes organizam a implementação.\nE) Componentes não mapeiam hardware, classes mostram estrutura estática (não agrupamento lógico) e o de implantação não faz agrupamento."
-    }
+      "correta": "Gabarito A. Cada diagrama da UML responde a uma pergunta diferente: I) Implantação (deployment): em quais nós de hardware cada artefato de software roda? II) Componentes: como a implementação é dividida em módulos e de quem cada um depende? III) Sequência: quais mensagens os objetos trocam e em que ordem no tempo? IV) Pacotes: como agrupar elementos logicamente e quais grupos dependem de quais? A sequência Implantação, Componentes, Sequência, Pacotes é a da alternativa A.",
+      "distratores": "B) Inverte I e II: quem relaciona software com hardware é o de implantação; o de componentes mostra a estrutura do software.\nC) O diagrama de comunicação também mostra troca de mensagens, mas destaca os vínculos entre objetos, não a ordem no tempo. Para \"ao longo do tempo\", o diagrama é o de sequência.\nD) Troca II e IV: pacotes agrupam elementos logicamente; componentes organizam a implementação.\nE) Componentes não mapeiam hardware, o diagrama de classes mostra estrutura estática (não agrupamento) e o de implantação não faz agrupamento lógico."
+    },
+    "dica": "Pista de cada enunciado: \"nós de hardware\" = implantação; \"ao longo do tempo\" = sequência; \"agrupar\" = pacotes."
   },
   {
     "id": "POSCOMP2017-Q70",
@@ -971,10 +971,10 @@
       "E": "Padrões, portabilidade, desempenho."
     },
     "gabarito": "B",
-    "gabarito_conferido": false,
     "justificativa": {
-      "correta": "I) Impor a linguagem de programação é um requisito de implementação. II) Funcionar em vários navegadores é portabilidade. III) Consumir a API de outro sistema é interoperabilidade.",
-      "distratores": "A) Nenhum item fala de tempo de resposta (desempenho), e usar uma API externa é integração entre sistemas, não um padrão a seguir.\nC) O requisito I impõe uma tecnologia, não eficiência, e rodar em vários navegadores é portabilidade, não padrões.\nD) Troca II e III: vários navegadores é portabilidade; integrar-se a uma API externa é interoperabilidade.\nE) Impor a linguagem é implementação (padrões se referem a normas e processos a seguir), e nenhum item trata de desempenho."
-    }
+      "correta": "Gabarito B. Seguindo a classificação de Sommerville para requisitos não funcionais: I) Impor a linguagem Java é requisito organizacional de implementação, pois restringe a tecnologia usada na construção. II) Funcionar em Chrome, Edge e Safari é portabilidade, um requisito de produto: o sistema deve rodar em ambientes diferentes. III) Consumir a API REST de uma rede social é interoperabilidade, um requisito externo: o sistema precisa se integrar a outro sistema fora do seu controle.",
+      "distratores": "A) Nenhum item fala de tempo de resposta (desempenho), e usar uma API externa é integração entre sistemas, não seguir um padrão.\nC) O requisito I impõe uma tecnologia, não trata de eficiência; e rodar em vários navegadores é portabilidade, não padrões.\nD) Troca II e III: vários navegadores é portabilidade; integrar-se a uma API externa é interoperabilidade.\nE) Impor a linguagem é implementação (padrões se referem a normas e processos a seguir) e nenhum item trata de desempenho."
+    },
+    "dica": "Pergunte: o requisito limita a tecnologia (implementação), o ambiente de execução (portabilidade) ou a conversa com outro sistema (interoperabilidade)?"
   }
 ]
