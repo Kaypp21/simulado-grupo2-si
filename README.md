@@ -85,13 +85,12 @@ Ao final do simulado, o usuário vê um card com o link do formulário de avalia
 
 Formulário: [Avaliação do Simulado Digital de Engenharia de Software](https://form.jotform.com/263353204498056)
 
-## 10. Integrantes e participação
+## 10. Integrantes 
 
-| Integrante | Etapas em que participou | Principais atividades |
-|---|---|---|
-| `Nome 1` | `Ex.: 1, 2, 3, 4, 5` | `Ex.: seleção de questões, desenvolvimento do site` |
-| `Nome 2` | `...` | `...` |
-| `Nome 3` | `...` | `...` |
+- Kayan Paiva Pereira
+- Ricardo Gomes de Brito
+- Rafael da Felicidade Barbosa
+- Laysa Luiza Borges Lopes
 
 ## 11. Melhorias futuras
 
