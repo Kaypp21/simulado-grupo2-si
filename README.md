@@ -91,6 +91,7 @@ Formulário: [Avaliação do Simulado Digital de Engenharia de Software](https:/
 - Ricardo Gomes de Brito
 - Rafael da Felicidade Barbosa
 - Laysa Luiza Borges Lopes
+- Jadyr Rezende dos Santos Neto
 
 ## 11. Melhorias futuras
 
